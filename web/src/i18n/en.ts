@@ -389,4 +389,12 @@ export const en: Record<string, string> = {
   'tab.checkerDesc': 'Verification cycles and pool health over time.',
   'tab.scraperDesc': 'Yield and state of every collection source.',
   'tab.securityDesc': 'Bans, target-side errors, sessions and admin actions.',
+  'tab.targets': 'Target sites',
+  'tab.targetsDesc': 'Success rate per site and category',
+  'targets.note': 'Blocks (403, captcha, geo-block) are only detected on plain HTTP: HTTPS tunnels are opaque. The rate shown is therefore a maximum. Only sites with at least 20 requests are listed.',
+  'targets.host': 'Site',
+  'targets.pool': 'Category',
+  'targets.requests': 'Requests',
+  'targets.blocked': 'Blocks detected',
+  'targets.success': 'Success',
 };

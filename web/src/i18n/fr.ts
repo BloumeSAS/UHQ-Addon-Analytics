@@ -389,4 +389,12 @@ export const fr: Record<string, string> = {
   'tab.checkerDesc': 'Cycles de vérification et évolution de la santé du pool.',
   'tab.scraperDesc': 'Rendement et état de chaque source de collecte.',
   'tab.securityDesc': 'Bannissements, erreurs côté cible, sessions et actions admin.',
+  'tab.targets': 'Sites cibles',
+  'tab.targetsDesc': 'Taux de réussite par site et par catégorie',
+  'targets.note': 'Les blocages (403, captcha, géo-blocage) ne sont détectés qu’en HTTP clair : en HTTPS le tunnel est opaque. Le taux affiché est donc un maximum. Seuls les sites avec au moins 20 requêtes sont listés.',
+  'targets.host': 'Site',
+  'targets.pool': 'Catégorie',
+  'targets.requests': 'Requêtes',
+  'targets.blocked': 'Blocages détectés',
+  'targets.success': 'Réussite',
 };

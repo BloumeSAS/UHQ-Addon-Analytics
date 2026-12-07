@@ -5,7 +5,7 @@ import { PanelClient, authenticate } from './panel-client.service';
 import { langOf, msg } from './lang';
 
 /** Sections exposées par le panel sous /api/panel/analytics/<section>. */
-const SECTIONS = new Set(['overview', 'accounts', 'activity', 'categories', 'pool', 'checker', 'scraper', 'security']);
+const SECTIONS = new Set(['overview', 'accounts', 'activity', 'categories', 'pool', 'checker', 'scraper', 'security', 'targets']);
 /** Paramètres de requête transmis tels quels au panel (liste blanche). */
 const FORWARDED = ['days', 'tz', 'q', 'sort', 'order', 'limit', 'offset', 'pool', 'status', 'accountId'];
 

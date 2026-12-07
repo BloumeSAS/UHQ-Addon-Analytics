@@ -11,6 +11,7 @@ import Pool from './admin/Pool';
 import Checker from './admin/Checker';
 import Scraper from './admin/Scraper';
 import Security from './admin/Security';
+import Targets from './admin/Targets';
 
 /**
  * Sections, regroupées comme dans Paramètres du panel : le menu latéral
@@ -26,6 +27,7 @@ const SECTIONS = [
   { id: 'pool', icon: 'pool', group: 'infra' },
   { id: 'checker', icon: 'checker', group: 'infra' },
   { id: 'scraper', icon: 'scraper', group: 'infra' },
+  { id: 'targets', icon: 'categories', group: 'usage' },
   { id: 'security', icon: 'security', group: 'security' },
 ] as const satisfies readonly { id: string; icon: IconName; group: string }[];
 
@@ -119,6 +121,7 @@ export default function Admin() {
           {tab === 'pool' && <Pool {...props} />}
           {tab === 'checker' && <Checker {...props} />}
           {tab === 'scraper' && <Scraper {...props} />}
+          {tab === 'targets' && <Targets {...props} />}
           {tab === 'security' && <Security {...props} />}
         </div>
       </div>
